@@ -1,0 +1,146 @@
+Browserslist: caniuse-lite is outdated. Please run:
+npx browserslist@latest --update-db
+
+Why you should do it regularly:
+https://github.com/browserslist/browserslist#browsers-data-updating
+Listening on port 3000
+
+
+  Functional Tests
+    POST /api/solve
+      1) Solve a puzzle with valid puzzle string
+      √ Solve a puzzle with missing puzzle string
+      √ Solve a puzzle with invalid characters
+      √ Solve a puzzle with incorrect length
+      2) Solve a puzzle that cannot be solved
+    POST /api/check
+      3) Check a puzzle placement with all fields
+      4) Check a puzzle placement with single placement conflict
+      5) Check a puzzle placement with multiple placement conflicts
+      6) Check a puzzle placement with all placement conflicts
+      √ Check a puzzle placement with missing required fields
+      √ Check a puzzle placement with invalid characters
+      √ Check a puzzle placement with incorrect length
+      7) Check a puzzle placement with invalid placement coordinate
+      8) Check a puzzle placement with invalid placement value
+
+
+  6 passing (181ms)
+  8 failing
+
+  1) Functional Tests
+       POST /api/solve
+         Solve a puzzle with valid puzzle string:
+     Uncaught AssertionError: expected undefined to equal '827549613916832475345761892438176259652493781179258346794685321281937564563214987'
+      at C:\Users\dev_l\OneDrive\Desktop\FCC Projects\boilerplate-project-sudoku-solver\tests\/2_functional-tests.js:20:18
+      at Test.Request.callback (node_modules\superagent\lib\node\index.js:716:12)
+      at C:\Users\dev_l\OneDrive\Desktop\FCC Projects\boilerplate-project-sudoku-solver\node_modules\superagent\lib\node\index.js:916:18
+      at IncomingMessage.<anonymous> (node_modules\superagent\lib\node\parsers\json.js:19:7)
+      at IncomingMessage.emit (node:events:530:35)
+      at endReadableNT (node:internal/streams/readable:1698:12)
+      at processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+  2) Functional Tests
+       POST /api/solve
+         Solve a puzzle that cannot be solved:
+
+      Uncaught AssertionError: expected 'Expected puzzle to be 81 characters long' to equal 'Puzzle cannot be solved'
+      + expected - actual
+
+      -Expected puzzle to be 81 characters long
+      +Puzzle cannot be solved
+      
+      at C:\Users\dev_l\OneDrive\Desktop\FCC Projects\boilerplate-project-sudoku-solver\tests\/2_functional-tests.js:62:18
+      at Test.Request.callback (node_modules\superagent\lib\node\index.js:716:12)
+      at C:\Users\dev_l\OneDrive\Desktop\FCC Projects\boilerplate-project-sudoku-solver\node_modules\superagent\lib\node\index.js:916:18
+      at IncomingMessage.<anonymous> (node_modules\superagent\lib\node\parsers\json.js:19:7)
+      at IncomingMessage.emit (node:events:530:35)
+      at endReadableNT (node:internal/streams/readable:1698:12)
+      at processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+  3) Functional Tests
+       POST /api/check
+         Check a puzzle placement with all fields:
+     Uncaught AssertionError: expected { Object (error) } to have property 'valid'
+      at C:\Users\dev_l\OneDrive\Desktop\FCC Projects\boilerplate-project-sudoku-solver\tests\/2_functional-tests.js:76:18
+      at Test.Request.callback (node_modules\superagent\lib\node\index.js:716:12)
+      at C:\Users\dev_l\OneDrive\Desktop\FCC Projects\boilerplate-project-sudoku-solver\node_modules\superagent\lib\node\index.js:916:18
+      at IncomingMessage.<anonymous> (node_modules\superagent\lib\node\parsers\json.js:19:7)
+      at IncomingMessage.emit (node:events:530:35)
+      at endReadableNT (node:internal/streams/readable:1698:12)
+      at processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+  4) Functional Tests
+       POST /api/check
+         Check a puzzle placement with single placement conflict:
+     Uncaught AssertionError: expected undefined to be false
+      at C:\Users\dev_l\OneDrive\Desktop\FCC Projects\boilerplate-project-sudoku-solver\tests\/2_functional-tests.js:87:18
+      at Test.Request.callback (node_modules\superagent\lib\node\index.js:716:12)
+      at C:\Users\dev_l\OneDrive\Desktop\FCC Projects\boilerplate-project-sudoku-solver\node_modules\superagent\lib\node\index.js:916:18
+      at IncomingMessage.<anonymous> (node_modules\superagent\lib\node\parsers\json.js:19:7)
+      at IncomingMessage.emit (node:events:530:35)
+      at endReadableNT (node:internal/streams/readable:1698:12)
+      at processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+  5) Functional Tests
+       POST /api/check
+         Check a puzzle placement with multiple placement conflicts:
+     Uncaught AssertionError: expected undefined to be false
+      at C:\Users\dev_l\OneDrive\Desktop\FCC Projects\boilerplate-project-sudoku-solver\tests\/2_functional-tests.js:98:18
+      at Test.Request.callback (node_modules\superagent\lib\node\index.js:716:12)
+      at C:\Users\dev_l\OneDrive\Desktop\FCC Projects\boilerplate-project-sudoku-solver\node_modules\superagent\lib\node\index.js:916:18
+      at IncomingMessage.<anonymous> (node_modules\superagent\lib\node\parsers\json.js:19:7)
+      at IncomingMessage.emit (node:events:530:35)
+      at endReadableNT (node:internal/streams/readable:1698:12)
+      at processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+  6) Functional Tests
+       POST /api/check
+         Check a puzzle placement with all placement conflicts:
+     Uncaught AssertionError: expected undefined to be false
+      at C:\Users\dev_l\OneDrive\Desktop\FCC Projects\boilerplate-project-sudoku-solver\tests\/2_functional-tests.js:109:18
+      at Test.Request.callback (node_modules\superagent\lib\node\index.js:716:12)
+      at C:\Users\dev_l\OneDrive\Desktop\FCC Projects\boilerplate-project-sudoku-solver\node_modules\superagent\lib\node\index.js:916:18
+      at IncomingMessage.<anonymous> (node_modules\superagent\lib\node\parsers\json.js:19:7)
+      at IncomingMessage.emit (node:events:530:35)
+      at endReadableNT (node:internal/streams/readable:1698:12)
+      at processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+  7) Functional Tests
+       POST /api/check
+         Check a puzzle placement with invalid placement coordinate:
+
+      Uncaught AssertionError: expected 'Expected puzzle to be 81 characters long' to equal 'Invalid coordinate'
+      + expected - actual
+
+      -Expected puzzle to be 81 characters long
+      +Invalid coordinate
+      
+      at C:\Users\dev_l\OneDrive\Desktop\FCC Projects\boilerplate-project-sudoku-solver\tests\/2_functional-tests.js:151:18
+      at Test.Request.callback (node_modules\superagent\lib\node\index.js:716:12)
+      at C:\Users\dev_l\OneDrive\Desktop\FCC Projects\boilerplate-project-sudoku-solver\node_modules\superagent\lib\node\index.js:916:18
+      at IncomingMessage.<anonymous> (node_modules\superagent\lib\node\parsers\json.js:19:7)
+      at IncomingMessage.emit (node:events:530:35)
+      at endReadableNT (node:internal/streams/readable:1698:12)
+      at processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+  8) Functional Tests
+       POST /api/check
+         Check a puzzle placement with invalid placement value:
+
+      Uncaught AssertionError: expected 'Expected puzzle to be 81 characters long' to equal 'Invalid value'
+      + expected - actual
+
+      -Expected puzzle to be 81 characters long
+      +Invalid value
+      
+      at C:\Users\dev_l\OneDrive\Desktop\FCC Projects\boilerplate-project-sudoku-solver\tests\/2_functional-tests.js:161:18
+      at Test.Request.callback (node_modules\superagent\lib\node\index.js:716:12)
+      at C:\Users\dev_l\OneDrive\Desktop\FCC Projects\boilerplate-project-sudoku-solver\node_modules\superagent\lib\node\index.js:916:18
+      at IncomingMessage.<anonymous> (node_modules\superagent\lib\node\parsers\json.js:19:7)
+      at IncomingMessage.emit (node:events:530:35)
+      at endReadableNT (node:internal/streams/readable:1698:12)
+      at processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+
+
